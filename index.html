@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ZERO TO HERO TRADER</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .box {
+      position: relative;
+      max-width: 420px;
+      width: 100%;
+      padding: 32px 22px;
+      background: #0b0b0b;
+      border-radius: 20px;
+      text-align: center;
+      color: #fff;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .box::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      background: linear-gradient(
+        90deg,
+        #ff004c,
+        #00f7ff,
+        #00ff6a,
+        #ffea00,
+        #ff004c
+      );
+      animation: rotate 4s linear infinite;
+      z-index: -1;
+    }
+
+    .box::after {
+      content: "";
+      position: absolute;
+      inset: 3px;
+      background: #0b0b0b;
+      border-radius: 18px;
+      z-index: -1;
+    }
+
+    @keyframes rotate {
+      0% { filter: hue-rotate(0deg); }
+      100% { filter: hue-rotate(360deg); }
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #ccc;
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    ul {
+      list-style: none;
+      margin-bottom: 22px;
+    }
+
+    ul li {
+      font-size: 14px;
+      margin: 8px 0;
+      color: #eee;
+    }
+
+    .btn {
+      display: inline-block;
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(90deg, #00f7ff, #00ff6a);
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    .disclaimer {
+      font-size: 11px;
+      color: #777;
+      margin-top: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>ZERO TO HERO TRADER</h1>
+
+    <p>
+      BankNifty • Nifty • Stock Options  
+      <br>Smart Trading | Proper Guidance
+    </p>
+
+    <ul>
+      <li>✔ Daily Market Insights</li>
+      <li>✔ Risk Managed Trades</li>
+      <li>✔ Learning + Signals</li>
+      <li>✔ Growing Trader Community</li>
+    </ul>
+
+    <a class="btn" href="https://t.me/+YTzOOdWONS8zNzI1" target="_blank">
+      JOIN FREE TELEGRAM
+    </a>
+
+    <div class="disclaimer">
+      Market investment is subject to risk. Trade responsibly.
+    </div>
+  </div>
+
+</body>
+</html>
